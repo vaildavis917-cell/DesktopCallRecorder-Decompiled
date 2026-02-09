@@ -1,0 +1,3 @@
+﻿EntityFrameworkCore\Add-Migration -Name Recording -Project ZTRecorder.RxUiWpf
+
+Rename assembly to ZTRecorder

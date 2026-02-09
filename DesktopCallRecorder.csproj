@@ -1,0 +1,168 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>DesktopCallRecorder</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net472</TargetFramework>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="views/notificationview.baml" />
+    <None Remove="views/currentrecordingview.baml" />
+    <None Remove="views/fairusageview.baml" />
+    <None Remove="views/mainview.baml" />
+    <None Remove="views/recordingview.baml" />
+    <None Remove="recblue.ico" />
+    <None Remove="views/folderaccessview.baml" />
+    <None Remove="views/stealthconfirmdialog.baml" />
+    <None Remove="resources/recred.ico" />
+    <None Remove="views/notificationslistview.baml" />
+    <None Remove="views/settingsview.baml" />
+    <None Remove="resources/recorder128.png" />
+    <None Remove="views/renewalertview.baml" />
+    <None Remove="views/settingseditwindow.baml" />
+    <None Remove="license.txt" />
+    <None Remove="views/bugreportwindow.baml" />
+    <None Remove="resources/recodersplash3.png" />
+    <None Remove="resources/recodersplash2.png" />
+    <None Remove="views/activationview.baml" />
+    <None Remove="views/betalicensewindow.baml" />
+    <None Remove="views/licensewindow.baml" />
+    <None Remove="views/recordingslistview.baml" />
+    <None Remove="views/manualrecordingcontrolsview.baml" />
+    <None Remove="migrations.txt" />
+    <None Remove="activationpro/activation.txt" />
+    <None Remove="resources/recodersplash.png" />
+    <None Remove="app.baml" />
+    <None Remove="resources/outline_settings_black_24dp.png" />
+    <None Remove="views/passwordinputdialog.baml" />
+    <None Remove="views/menuview.baml" />
+    <None Remove="resources/cog-outline.png" />
+    <None Remove="loading.gif" />
+    <None Remove="ZTRecorder.RxUiWpf.Resources.RecBlue.ico" />
+    <None Remove="-" />
+    <EmbeddedResource Include="views/notificationview.baml" LogicalName="views/notificationview.baml" />
+    <EmbeddedResource Include="views/currentrecordingview.baml" LogicalName="views/currentrecordingview.baml" />
+    <EmbeddedResource Include="views/fairusageview.baml" LogicalName="views/fairusageview.baml" />
+    <EmbeddedResource Include="views/mainview.baml" LogicalName="views/mainview.baml" />
+    <EmbeddedResource Include="views/recordingview.baml" LogicalName="views/recordingview.baml" />
+    <EmbeddedResource Include="recblue.ico" LogicalName="recblue.ico" />
+    <EmbeddedResource Include="views/folderaccessview.baml" LogicalName="views/folderaccessview.baml" />
+    <EmbeddedResource Include="views/stealthconfirmdialog.baml" LogicalName="views/stealthconfirmdialog.baml" />
+    <EmbeddedResource Include="resources/recred.ico" LogicalName="resources/recred.ico" />
+    <EmbeddedResource Include="views/notificationslistview.baml" LogicalName="views/notificationslistview.baml" />
+    <EmbeddedResource Include="views/settingsview.baml" LogicalName="views/settingsview.baml" />
+    <EmbeddedResource Include="resources/recorder128.png" LogicalName="resources/recorder128.png" />
+    <EmbeddedResource Include="views/renewalertview.baml" LogicalName="views/renewalertview.baml" />
+    <EmbeddedResource Include="views/settingseditwindow.baml" LogicalName="views/settingseditwindow.baml" />
+    <EmbeddedResource Include="license.txt" LogicalName="license.txt" />
+    <EmbeddedResource Include="views/bugreportwindow.baml" LogicalName="views/bugreportwindow.baml" />
+    <EmbeddedResource Include="resources/recodersplash3.png" LogicalName="resources/recodersplash3.png" />
+    <EmbeddedResource Include="resources/recodersplash2.png" LogicalName="resources/recodersplash2.png" />
+    <EmbeddedResource Include="views/activationview.baml" LogicalName="views/activationview.baml" />
+    <EmbeddedResource Include="views/betalicensewindow.baml" LogicalName="views/betalicensewindow.baml" />
+    <EmbeddedResource Include="views/licensewindow.baml" LogicalName="views/licensewindow.baml" />
+    <EmbeddedResource Include="views/recordingslistview.baml" LogicalName="views/recordingslistview.baml" />
+    <EmbeddedResource Include="views/manualrecordingcontrolsview.baml" LogicalName="views/manualrecordingcontrolsview.baml" />
+    <EmbeddedResource Include="migrations.txt" LogicalName="migrations.txt" />
+    <EmbeddedResource Include="activationpro/activation.txt" LogicalName="activationpro/activation.txt" />
+    <EmbeddedResource Include="resources/recodersplash.png" LogicalName="resources/recodersplash.png" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+    <EmbeddedResource Include="resources/outline_settings_black_24dp.png" LogicalName="resources/outline_settings_black_24dp.png" />
+    <EmbeddedResource Include="views/passwordinputdialog.baml" LogicalName="views/passwordinputdialog.baml" />
+    <EmbeddedResource Include="views/menuview.baml" LogicalName="views/menuview.baml" />
+    <EmbeddedResource Include="resources/cog-outline.png" LogicalName="resources/cog-outline.png" />
+    <EmbeddedResource Include="loading.gif" LogicalName="loading.gif" />
+    <EmbeddedResource Include="ZTRecorder.RxUiWpf.Resources.RecBlue.ico" LogicalName="ZTRecorder.RxUiWpf.Resources.RecBlue.ico" />
+    <EmbeddedResource Include="-" LogicalName="              " />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.EntityFrameworkCore">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Microsoft.EntityFrameworkCore.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.EntityFrameworkCore.Sqlite">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Microsoft.EntityFrameworkCore.Sqlite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reactive">
+      <HintPath>../recorder_extract/nupkg/lib/net45/System.Reactive.dll</HintPath>
+    </Reference>
+    <Reference Include="Squirrel">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Squirrel.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <HintPath>../.dotnet/shared/Microsoft.NETCore.App/8.0.23/WindowsBase.dll</HintPath>
+    </Reference>
+    <Reference Include="Autofac">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Autofac.dll</HintPath>
+    </Reference>
+    <Reference Include="ReactiveUI.Wpf">
+      <HintPath>../recorder_extract/nupkg/lib/net45/ReactiveUI.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="MahApps.Metro">
+      <HintPath>../recorder_extract/nupkg/lib/net45/MahApps.Metro.dll</HintPath>
+    </Reference>
+    <Reference Include="ReactiveUI">
+      <HintPath>../recorder_extract/nupkg/lib/net45/ReactiveUI.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../.dotnet/shared/Microsoft.NETCore.App/8.0.23/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Splat">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Splat.dll</HintPath>
+    </Reference>
+    <Reference Include="Ookii.Dialogs.Wpf">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Ookii.Dialogs.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="DynamicData">
+      <HintPath>../recorder_extract/nupkg/lib/net45/DynamicData.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.EntityFrameworkCore.Relational">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Microsoft.EntityFrameworkCore.Relational.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="Splat.Autofac">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Splat.Autofac.dll</HintPath>
+    </Reference>
+    <Reference Include="Recorder.Toaster">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Recorder.Toaster.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="TagLibSharp">
+      <HintPath>../recorder_extract/nupkg/lib/net45/TagLibSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Interop.UIAutomationClient">
+      <HintPath>../recorder_extract/nupkg/lib/net45/Interop.UIAutomationClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>../.dotnet/shared/Microsoft.NETCore.App/8.0.23/System.Runtime.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="YamlDotNet">
+      <HintPath>../recorder_extract/nupkg/lib/net45/YamlDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>../recorder_extract/nupkg/lib/net45/System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="ReactiveUI.Fody.Helpers">
+      <HintPath>../recorder_extract/nupkg/lib/net45/ReactiveUI.Fody.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations">
+      <HintPath>../.dotnet/shared/Microsoft.NETCore.App/8.0.23/System.ComponentModel.DataAnnotations.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

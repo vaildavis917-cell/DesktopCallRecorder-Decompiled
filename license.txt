@@ -1,0 +1,5 @@
+﻿LGPL libraries
+ - TagLib https://github.com/mono/taglib-sharp
+ - Lame codec  https://lame.sourceforge.io/
+ MIT
+ - NAUDIO

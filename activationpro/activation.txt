@@ -1,0 +1,2 @@
+Key is in Computer\HKEY_CURRENT_USER\Software\Domit\DCR
+File is in C:\Users\alexa\AppData\Roaming\Common
