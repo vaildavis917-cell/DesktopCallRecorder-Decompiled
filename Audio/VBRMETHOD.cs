@@ -1,0 +1,11 @@
+namespace AudioStreamer.Mp3;
+
+internal enum VBRMETHOD
+{
+	VBR_METHOD_NONE = -1,
+	VBR_METHOD_DEFAULT,
+	VBR_METHOD_OLD,
+	VBR_METHOD_NEW,
+	VBR_METHOD_MTRH,
+	VBR_METHOD_ABR
+}
